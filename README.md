@@ -15,7 +15,7 @@ A lightweight CLI tool that monitors REST APIs for changes. It crawls all reacha
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/api-monitor.git
+git clone https://github.com/h589487/api-monitor.git
 cd api-monitor
 
 # Build the project
